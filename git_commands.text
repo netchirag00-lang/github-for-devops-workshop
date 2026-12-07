@@ -1,0 +1,20 @@
+git init -                 to initialize empty filesystem
+git add -                  to process the file from untracked to staged 
+git status -               to check the status 
+git commit -m "message" -  to commit the file writing message is mendatory 
+Dir -                      for windows to check the file 
+ls -                       for linux
+Git restore                to restore the file when untracked 
+staged to Untracked        git rm --cache filename 
+git push -                 to push our local repositroy to github using personal access token 
+git remote -v -            to check if the remote repo added or not 
+we we carete a repo on github it branch name is main and when we create repo on local it branch name is master 
+git push origin master 
+to generate the the token - go to settings - developer settings - personal token
+git remote set-url origin http://your-token@github.com/and your profile
+git push origin main 
+
+we can clone the repo or we can fork the repo
+fork - (github to github)
+clone - (github to local)
+without token using key SSH 
